@@ -1,0 +1,9 @@
+﻿{
+  "display_name": "冒险档案",
+  "author": "senyayume",
+  "version": "2.0.0",
+  "js": "adventurer-dossier.user.js",
+  "auto_update": true,
+  "homePage": "https://github.com/senyayume/tavern-adventurer-dossier",
+  "description": "游戏化活跃记录与角色档案：冒险档案魔棒入口、时光星图、勋章、行囊、主题、衣装柜、同行伙伴和本地/扩展设置双写备份。"
+}
